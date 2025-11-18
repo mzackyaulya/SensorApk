@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "293119160946",
+    "project_id": "visitordetection",
+    "storage_bucket": "visitordetection.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:293119160946:android:46901db477bb300d60c8eb",
+        "android_client_info": {
+          "package_name": "com.visitordetection.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRc7-xW2jEdb3Tr9wRF1NgGCPPrdxrYlM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
